@@ -56,7 +56,7 @@ This section provides an example setup with all UDP and TCP redirection. The V2R
 Then profit with:
 
 ```
-cproxy --port 1082 --mode tproxy -- <your-program> --arg1 --arg2 ...
+sudo cproxy --port 1082 --mode tproxy -- <your-program> --arg1 --arg2 ...
 ```
 
 ## Without `tproxy`
@@ -144,5 +144,5 @@ V2Ray config:
 Then profit with:
 
 ```
-cproxy --port 1082 -- <your-program> --arg1 --arg2 ...
+sudo cproxy --port 1082 -- <your-program> --arg1 --arg2 ...
 ```
